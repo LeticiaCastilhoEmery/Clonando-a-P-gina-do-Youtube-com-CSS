@@ -1,0 +1,256 @@
+@font-face { font-family: RobotoBlack;
+src: url("Roboto-Black.ttf");
+}
+
+@font-face { font-family: Roboto;
+src: url("Roboto-Regular.ttf");
+}
+
+@font-face { font-family: RobotoBold;
+src: url("Roboto-Bold.ttf");
+}
+
+@font-face {font-family: RobotoSemiBold;
+src: url("Roboto/static/Roboto-SemiBold.ttf")}
+
+body {display: flex;
+        margin: 0;
+        flex-direction: column;
+        }
+
+nav {display: flex;
+    flex-direction: row;
+height: 3.5rem;
+align-items: center;
+align-content: flex-start;
+justify-content: space-between;
+
+}
+
+#Navleft {display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    margin-left: 1.5rem;
+    justify-items: start;
+}
+
+#Logo {margin: 0;
+        padding: 0;}
+
+#Menu {align-items: flex-start;
+        border: transparent;
+        background: transparent;
+        width: 1.5rem;
+        height: 1.5rem;
+        margin: 0;
+        padding: 0;
+        cursor: pointer;}
+
+#Navright {display: flex;
+            justify-items: end;
+             gap: 1.5rem;
+            margin-right: 1.5rem;
+            align-items: center;
+                row-gap: 2rem;}
+
+#Perfil {margin: 0;
+        border: 0;
+        background: none;
+        border: none;
+        padding: 0;
+        cursor: pointer;}
+
+#Perfil img {width: 2.125rem;
+        height: 2.125rem;
+        border-radius: 50%;
+        margin: 0;
+        padding: 0;;
+        }
+
+#Creator {border: 0;
+        background: 0;
+        width: 1.5rem;
+        height: 1.5rem;
+        margin: 0;
+        padding: 0;
+        cursor: pointer;}
+
+#Bell {border: 0;
+        background: 0;
+        width: 1.5rem;
+        height: 1.5rem;
+        margin: 0;
+        padding: 0;
+        cursor: pointer;}
+
+#Pesquisar {display: flex;
+            flex-direction: row;    
+            gap: 0;
+            justify-items: center;
+            align-items: center;}
+
+#Pesquisar textarea {width: 21.75rem;
+                    height: 2.5rem;
+                    margin: 0;
+                    padding: 0;
+                    border: 1px solid #CCCCCC;
+                    border-radius: 0;
+                    box-sizing: border-box;}
+
+#Search img {width: 1.5rem;
+            height: 1.5rem;   
+        }
+
+#Search {width: 3.563rem;
+                height: 2.5rem;
+                border-radius: 0;
+                border: 1px solid #CCCCCC;            
+                border-left: none;
+                background-color: #F8F8F8;
+                padding: 0;
+                box-sizing: border-box;
+                cursor: pointer;}
+
+#Principal {display: flex;
+        flex-direction: row;
+        gap: 1.563rem}
+
+main {display: flex;
+        flex-direction: column;
+         width: 59.5rem;
+        margin-top: 1.688rem;
+        margin-left: 4.688rem;
+        padding: 0;}
+
+main iframe {width: 59.5rem;
+                height: 33.563rem;
+                margin-bottom: 1rem;}
+
+main h2 {font-family: 'RobotoSemiBold', 'Inter';
+         font-size: 1.25rem;
+        padding: 0;
+        margin: 0;}
+
+#Opções {display: flex;
+        flex-direction: row;
+        height: 2.625rem;
+        margin-top: 1rem;
+        width: 59.5rem;
+        gap: 2.625rem;;}
+
+#Foto img {border-radius: 50%;
+        width: 2.625rem;
+        height: 2.625rem;}
+
+#Nome {display: flex;
+        font-family: 'RobotoSemiBold', 'Inter';
+        font-size: 0.875rem;
+        text-decoration: none;
+        color: black;
+        justify-items: flex-start;}
+
+#Canal {display: flex;
+        flex-direction: row;
+        gap: 0.75rem;
+        }
+
+#Canal span {font-family: 'Roboto', 'Inter';
+        font-size: 0.875rem;
+        }
+#NomeDescrip {justify-items: flex-start;
+                align-items: center;}
+
+#Inscrever {width: 9.938rem;
+             background-color: #CC0000;
+        border-radius: 0.125rem;
+        border: 0;
+        color: white;
+        text-transform: uppercase;
+        font-family: 'RobotoSemiBold', 'Inter';
+        font-size: 0.875rem;
+        cursor: pointer;
+        }
+
+.Botões {display: flex;
+        background: none;
+        border: none;
+        width: fit-content;
+        padding: 0;
+        align-items: center;
+        cursor: pointer;}
+
+.Botões span {font-family: 'RobotoSemiBold', 'Inter';
+                font-size: 0.875rem;
+                margin-left: 0.5rem;}
+
+.Gostei img {width: 1.5rem;
+             height: 1.5rem}
+
+#Descrição h3 {font-family: 'RobotoSemiBold', 'Inter';
+                font-size: 0.875rem;}
+
+#Descrição p {font-family: 'Roboto', 'Inter';
+                font-size: 0.875rem;
+                color: #515151;
+                width: 31.875rem;}
+
+.Hashtag {font-family: 'RobotoSemiBold', 'Inter';
+                font-size: 0.875rem;}
+
+
+
+aside ul {list-style: none;
+        margin: 0;
+        padding: 0;
+        gap: 1rem;}
+
+.Descrição {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.Descrição h3 {font-family: 'RobotoSemiBold', 'Inter';
+                font-size: 0.875rem;
+                width: 12.25rem;
+                max-height: 2rem;
+                margin: 0;
+                align-items: flex-start;
+                overflow: hidden;
+        }
+
+aside {display: flex;
+        flex-direction: column;
+        margin-right: 1rem;
+        margin-top: 1.75rem;
+       }
+
+aside li a {display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 1rem;
+        text-decoration: none;
+        color: black;
+        width: 100%;
+        height: 100%;
+}
+
+aside li {width: 23.25rem;
+        height: 5.625rem;
+        padding: 0;
+        margin: 0;
+        margin-bottom: 1rem;}
+
+aside ul li img {width: 10rem;
+                height: auto;}
+
+.Descrição p {font-family: 'Roboto', 'Inter';
+                font-size: 0.75rem;
+                color: #515151;
+                margin: 0;
+                margin-top: 0.938rem;
+                align-items: end;}
+
+
+
+
